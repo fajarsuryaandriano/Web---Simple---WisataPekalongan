@@ -1,0 +1,489 @@
+/* Reset dan variable */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef2f5;
+    text-align: center;
+    font-family: 'Segoe UI', Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+}
+
+#wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+main {
+    background: #fff;
+    width: 100%;
+    margin: auto;
+    text-align: left;
+    padding: 2px;
+    overflow: hidden;
+}
+
+header {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.header {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.header-overlay h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.header-overlay p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Navigasi */
+nav {
+    width: 100%;
+    background-color: #0F3B4A;
+    position: relative;
+    overflow: hidden;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: inline-block;
+    color: #F4F4F4;
+    padding: 12px 20px;
+    text-decoration: none;
+    background: #0F3B4A;
+    border-right: 1px solid #2A6B7C;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #FFD966;
+    background: #1A5F7A;
+    transform: translateY(-2px);
+}
+
+/* Bagian Run */
+#runningtext {
+    width: 100%;
+    height: 30px;
+    padding: 5px 0;
+    background-color: #FFE8C5;
+    color: #1A5F7A;
+    font-weight: bold;
+    position: relative;
+}
+
+/* Side bar yg kanan) */
+aside {
+    padding: 10px;
+    width: 28%;
+    background-color: #FDF9F2;
+    position: relative;
+    float: right;
+    border-left: 1px solid #E0D6C5;
+}
+
+.widget {
+    width: 100%;
+    padding: 5px;
+    background: #ffffff;
+    border: 1px solid #E0D6C5;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.iklan {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.judulwidget {
+    background: linear-gradient(135deg, #1A5F7A, #0F3B4A);
+    padding: 8px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 8px 8px 0 0;
+    margin-top: -5px;
+    margin-bottom: 8px;
+}
+
+.widget ul {
+    margin: 0;
+    padding: 5px;
+    list-style-type: none;
+}
+
+.widget li {
+    padding: 5px 0;
+    border-bottom: 1px dotted #ddd;
+}
+
+.widget li a {
+    color: #1A5F7A;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.widget li a:hover {
+    color: #F4A261;
+    padding-left: 5px;
+}
+
+/* Slogan teks animasi */
+.slogan-animasi {
+    text-align: center;
+    background: #E8F0F3;
+    padding: 15px;
+    border-radius: 20px;
+    animation: fadeUp 0.8s ease;
+}
+
+.slogan-animasi p {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #1A5F7A;
+    animation: pulse 2s infinite;
+}
+
+.slogan-icon {
+    font-size: 1.8rem;
+    margin-top: 5px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.7; transform: scale(1);}
+    50% { opacity: 1; transform: scale(1.02);}
+    100% { opacity: 0.7; transform: scale(1);}
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0);}
+    50% { transform: translateY(-5px);}
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(15px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* Isi utama */
+#isi {
+    padding: 15px;
+    width: 70%;
+    float: left;
+    background-color: white;
+}
+
+.isipost {
+    background-color: #FEFCF8;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 15px;
+    overflow: auto;
+    text-align: justify;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.isipost:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.gambardepan {
+    float: left;
+    height: 160px;
+    width: 220px;
+    margin-right: 15px;
+    margin-top: 5px;
+    padding: 3px;
+    border: 1px solid #E0D6C5;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.isipost h2 {
+    font-size: 1.6rem;
+    color: #1A5F7A;
+    margin-top: 0;
+}
+
+.isipost h3 {
+    color: #F4A261;
+    margin-bottom: 8px;
+}
+
+.isipost a {
+    color: #1A5F7A;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.isipost a:hover {
+    text-decoration: underline;
+    color: #F4A261;
+}
+
+/* halaman detail ada 3 file */
+.isipost-detail {
+    background-color: #FEFCF8;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 20px;
+    overflow: auto;
+    text-align: justify;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.isipost-detail h2 {
+    font-size: 2rem;
+    color: #1A5F7A;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.gambar-detail {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.detail-info h3 {
+    color: #F4A261;
+    margin: 20px 0 10px 0;
+    font-size: 1.3rem;
+}
+
+.detail-info ul, .detail-info p {
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+.detail-info li {
+    margin-bottom: 5px;
+}
+
+.galeri-detail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.galeri-detail img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.galeri-detail img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.kembali-button {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.kembali-button a {
+    display: inline-block;
+    background: #1A5F7A;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.kembali-button a:hover {
+    background: #F4A261;
+    color: #333;
+    transform: translateY(-2px);
+}
+
+/* Galeri grid */
+.galeri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.galeri-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.galeri-grid img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* FORM KONTAK */
+.tablekontak {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tablekontak td {
+    padding: 8px;
+}
+
+.kolom1 {
+    width: 120px;
+    font-weight: bold;
+}
+
+input, textarea {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 8px 12px;
+    font-family: inherit;
+    width: 100%;
+    max-width: 100%;
+}
+
+input[type="submit"], input[type="reset"] {
+    background: #1A5F7A;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    width: auto;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+    background: #F4A261;
+    color: #333;
+}
+
+.contact-info {
+    margin-top: 20px;
+    background: #E8F0F3;
+    padding: 15px;
+    border-radius: 16px;
+}
+
+/* bagian bawah footer */
+footer {
+    width: 100%;
+    background-color: #0F3B4A;
+    color: #FFE8C5;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.8rem;
+    clear: both;
+}
+
+/* Responsiv agar bisa compitible di mobile */
+
+@media (max-width: 768px) {
+    aside, #isi {
+        width: 100%;
+        float: none;
+    }
+    .gambardepan {
+        width: 100%;
+        height: auto;
+        float: none;
+        margin-bottom: 10px;
+    }
+    nav ul li a {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+    .header-overlay h1 {
+        font-size: 1.5rem;
+    }
+    .header-overlay p {
+        font-size: 0.8rem;
+    }
+    .kembali-button {
+        flex-direction: column;
+        align-items: center;
+    }
+    .isipost-detail h2 {
+        font-size: 1.5rem;
+    }
+    .detail-info ul, .detail-info p {
+        margin-left: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .judulwidget {
+        font-size: 14px;
+    }
+    .slogan-animasi p {
+        font-size: 0.8rem;
+    }
+    .isipost h2 {
+        font-size: 1.3rem;
+    }
+}
